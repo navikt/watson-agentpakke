@@ -1,7 +1,7 @@
 {
   "contractVersion": "1",
   "source": "navikt/copilot",
-  "sha": "24c7be23b9e247a1b18f920f60b39d9e46051481",
+  "sha": "aa4bfa85d39eca61d9e714fca3e6c43678065ce5",
   "items": {
     "accessibility": "instruction",
     "aha-oppgave": "skill",
@@ -69,6 +69,7 @@
     "security-core": "instruction",
     "security-owasp": "instruction",
     "security-review": "skill",
+    "sporsmal-til-brukeren": "instruction",
     "spring-boot-endpoint": "prompt",
     "spring-boot-scaffold": "skill",
     "terse-mode": "skill",
