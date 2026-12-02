@@ -1,7 +1,7 @@
 {
   "contractVersion": "1",
   "source": "navikt/copilot",
-  "sha": "aa4bfa85d39eca61d9e714fca3e6c43678065ce5",
+  "sha": "2b9030b90487107085816f2b5eebf08abcf99955",
   "items": {
     "accessibility": "instruction",
     "aha-oppgave": "skill",
