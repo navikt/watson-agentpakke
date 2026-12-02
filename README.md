@@ -15,6 +15,7 @@ Agentpakke for Team Holmes / Watson-porteføljen. Distribueres til nav-pilot med
 | skill     | `repo-activity-research` — oppsummer endringer i Watson-repoene                 |
 | skill     | `unleash-feature-toggle` — opprett/rydd opp feature toggles i Holmes-porteføljen |
 | skill     | `watson-setup` — sett opp watson-developer-lokalmiljø fra scratch               |
+| instruksjon | `sporsmal-til-brukeren` — ett spørsmål om gangen med svaralternativer via spørreverktøyet |
 | extension | `auto-format` — kjører `pnpm format:fix` i `watson-sak-frontend` etter endringer |
 
 ## Bygger videre på nav-pilot
