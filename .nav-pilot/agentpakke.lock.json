@@ -69,6 +69,7 @@
     "security-core": "instruction",
     "security-owasp": "instruction",
     "security-review": "skill",
+    "sporsmal-til-brukeren": "instruction",
     "spring-boot-endpoint": "prompt",
     "spring-boot-scaffold": "skill",
     "terse-mode": "skill",
