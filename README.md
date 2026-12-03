@@ -7,7 +7,6 @@ Agentpakke for Team Holmes / Watson-porteføljen. Distribueres til nav-pilot med
 
 | Type      | Navn                                                                           |
 | --------- | ------------------------------------------------------------------------------ |
-| agent     | `vaktmester` — rullerende ukentlig vakt for Holmes-teamet                       |
 | agent     | `nav-pilot` — lokal skygge av upstream-agenten med Holmes-tilpasninger           |
 | skill     | `aha-oppgave` — gjør Aha!-oppgaver klare for nav-pilot med intervju og felles mal |
 | skill     | `analytics-taxonomy` — Nav analytics-taksonomi (Umami)                          |
@@ -51,5 +50,5 @@ revisjon. Commit den filen slik at hele teamet installerer fra samme revisjon.
 
 ## Eierskap
 
-Team Holmes eier og vedlikeholder denne pakka. Endringer i `vaktmester`,
-Watson-skillene eller `auto-format` skjer her, ikke i `watson-developer`.
+Team Holmes eier og vedlikeholder denne pakka. Endringer i Watson-skillene eller
+`auto-format` skjer her, ikke i `watson-developer`.
