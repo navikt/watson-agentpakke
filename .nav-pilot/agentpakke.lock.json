@@ -79,7 +79,6 @@
     "threat-model": "skill",
     "tokenx-auth": "skill",
     "unleash-feature-toggle": "skill",
-    "vaktmester": "agent",
     "watson-setup": "skill",
     "web-design-reviewer": "skill",
     "worker": "agent",
