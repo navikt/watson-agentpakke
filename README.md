@@ -11,6 +11,7 @@ Agentpakke for Team Holmes / Watson-porteføljen. Distribueres til nav-pilot med
 | skill     | `aha-oppgave` — gjør Aha!-oppgaver klare for nav-pilot med intervju og felles mal |
 | skill     | `analytics-taxonomy` — Nav analytics-taksonomi (Umami)                          |
 | skill     | `explain-diff-html` — forklar en kodeendring/diff/PR som HTML                   |
+| skill     | `innsikt-grafer` — skriv SQL for grafer i Innblikk (Umami i BigQuery)           |
 | skill     | `repo-activity-research` — oppsummer endringer i Watson-repoene                 |
 | skill     | `unleash-feature-toggle` — opprett/rydd opp feature toggles i Holmes-porteføljen |
 | skill     | `watson-setup` — sett opp watson-developer-lokalmiljø fra scratch               |
